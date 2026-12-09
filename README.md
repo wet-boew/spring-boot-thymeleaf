@@ -15,10 +15,14 @@ Also, since the templates are based on Thymeleaf, they are plain HTML5 by defaul
 ## Version
 
 ### Current
-The current version of this library has the artifactId of `wet-cdts-spring-boot3-thymeleaf-starter` and the following requirements
-* Java 17 minimum
+The current version of this library has the artifactId of `wet-cdts-spring-boot4-thymeleaf-starter` and the following requirements
+* Java 21 minimum
 * JakartaEE
-* spring boot 3 / spring 6
+* spring boot 4 / spring 7
+* CDTS v5.1.1 (default `cdn.wettemplate.version.template` / `cdn.wettemplate.version.javascript` = `v5_1_1`)
+
+### Previous
+For spring boot 3 / spring 6 / Java 17 minimum, use the artifact `wet-cdts-spring-boot3-thymeleaf-starter` (5.0.x and earlier).
 
 ### Legacy
 For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the artifact `wet-cdts-spring-boot-thymeleaf-starter` that's found under the 
@@ -27,7 +31,7 @@ For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the 
 ## Building wet-cdts-spring-boot-thymeleaf-starter
 
 * Clone the repository
-* From the repository root, using java 8, run `maven install`
+* From the repository root, using java 21, run `mvn install`
 
 ## How to use wet-cdts-spring-boot-thymeleaf-starter
 
@@ -35,7 +39,7 @@ For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the 
 ```
     <dependency>
       <groupId>ca.canada.ised.wet.cdts</groupId>
-      <artifactId>wet-cdts-spring-boot3-thymeleaf-starter</artifactId>
+      <artifactId>wet-cdts-spring-boot4-thymeleaf-starter</artifactId>
       <version>RELEASE</version>
     </dependency>
 ```
@@ -46,7 +50,7 @@ For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the 
      * Web configuration.
      */
     @Configuration
-    public class WebConfig extends WebMvcConfigurerAdapter {
+    public class WebConfig implements WebMvcConfigurer {
     
         /** The cdn template interceptor. */
         @Autowired
@@ -55,7 +59,6 @@ For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the 
         /** {@inheritDoc} */
         @Override
         public void addInterceptors(InterceptorRegistry registry) {
-            super.addInterceptors(registry);
             registry.addInterceptor(cdnTemplateInterceptor);
         }
     }
@@ -89,9 +92,9 @@ For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the 
 ## Manually Releasing
 Currently the build infa does not allow direct contact to github, so releases will have to be done manually.
 For tagging in eclipse, see https://wiki.eclipse.org/EGit/User_Guide#Tagging
-1. Update the pom file manually to a released version, committing with message "creating a release of 4.0.32.X" 
+1. Update the pom file manually to a released version (e.g. `5.1.1-SNAPSHOT` -> `5.1.1`) and set the `<scm><tag>` to the tag name below, committing with message "creating a release of 5.1.1" 
 2. Ensure that the the project is built correctly
 3. In eclipse, open the history view of the pom file
 4. Click "Create Tag" on the commit
-5. Enter tag name of "wet-cdts-spring-boot-thymeleaf-starter-4.0.32.X" with message "Releasing 4.0.32.X"
+5. Enter tag name of "wet-cdts-spring-boot4-thymeleaf-starter-5.1.1" with message "Releasing 5.1.1"
 6. Push to upstream
