@@ -19,7 +19,7 @@
   <packaging>jar</packaging>
 
   <properties>
-    <java.version>21</java.version>
+    <java.version>17</java.version>
     <!-- Release Plugin Info. -->
     <git.project.id>wet-boew</git.project.id>
     <git.repo.name>spring-boot-thymeleaf</git.repo.name>
