@@ -16,7 +16,7 @@ Also, since the templates are based on Thymeleaf, they are plain HTML5 by defaul
 
 ### Current
 The current version of this library has the artifactId of `wet-cdts-spring-boot4-thymeleaf-starter` and the following requirements
-* Java 21 minimum
+* Java 17 minimum
 * JakartaEE
 * spring boot 4 / spring 7
 * CDTS v5.1.1 (default `cdn.wettemplate.version.template` / `cdn.wettemplate.version.javascript` = `v5_1_1`)
@@ -31,7 +31,7 @@ For spring boot 1.x / spring 4.x / Java EE / Java 7 minimum, please use use the 
 ## Building wet-cdts-spring-boot-thymeleaf-starter
 
 * Clone the repository
-* From the repository root, using java 21, run `mvn install`
+* From the repository root, using java 17, run `mvn install`
 
 ## How to use wet-cdts-spring-boot-thymeleaf-starter
 

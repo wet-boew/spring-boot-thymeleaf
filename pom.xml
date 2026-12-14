@@ -13,7 +13,7 @@
   <artifactId>wet-cdts-spring-boot4-thymeleaf-starter</artifactId>
 
   <!-- Version matches the CDTS version supported. -->
-  <version>5.1.1-SNAPSHOT</version>
+  <version>5.1.1</version>
 
   <name>WET CDTS Spring Boot Thymeleaf Starter</name>
   <packaging>jar</packaging>
