@@ -6,7 +6,7 @@ pipeline {
   }
 
   tools {
-    jdk 'openjdk-17'
+    jdk 'openjdk-21'
   }
    	
   options {
